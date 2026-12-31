@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f6f0;
+  --color-ink: #192c27;
+  --color-muted: #68766e;
+  --color-green: #315d4c;
+  --color-green-deep: #203d33;
+  --color-lime: #c7e18b;
+  --color-line: #dce2d8;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid #699a64;
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background: #d8e8c8;
+    color: var(--color-green-deep);
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-[min(1120px,calc(100%-48px))];
+  }
+
+  .eyebrow {
+    @apply mb-[22px] inline-flex items-center gap-[9px] text-[.73rem] font-bold uppercase tracking-[.13em] text-green;
+  }
+
+  .eyebrow::before {
+    @apply h-2 w-2 rounded-full bg-[#85a969] content-[''];
+  }
+
+  .section-title {
+    @apply mb-0 font-serif text-[clamp(2.5rem,4.6vw,4rem)] font-normal leading-[1.06] tracking-[-.07em];
+  }
+
+  .pill-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-[9px] rounded-full border border-green-deep bg-green-deep px-[19px] text-[.86rem] font-semibold text-white no-underline transition duration-150 hover:-translate-y-0.5 hover:bg-green;
+  }
+
+  .pill-button-secondary {
+    @apply border-[#c7d1c5] bg-transparent text-ink hover:bg-[#e9eee5];
+  }
+}
+
+@media (max-width: 800px) {
+  .shell {
+    @apply w-[min(100%-40px,680px)];
+  }
+}
+
+@media (max-width: 600px) {
+  .shell {
+    @apply w-[min(100%-36px,520px)];
+  }
+
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
