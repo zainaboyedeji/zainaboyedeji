@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #f5f6f0;
-  --color-ink: #192c27;
-  --color-muted: #68766e;
-  --color-green: #315d4c;
-  --color-green-deep: #203d33;
-  --color-lime: #c7e18b;
-  --color-line: #dce2d8;
+  --color-paper: #fbf8f0;
+  --color-ink: #172c27;
+  --color-muted: #58675e;
+  --color-green: #246b52;
+  --color-green-deep: #183c33;
+  --color-lime: #d9f26b;
+  --color-coral: #ed7557;
+  --color-blue: #6675dc;
+  --color-line: #e3e2d7;
   --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
 }
@@ -24,6 +26,9 @@
     color: var(--color-ink);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgb(237 117 87 / 8%), transparent 21rem),
+      radial-gradient(circle at 88% 14%, rgb(217 242 107 / 18%), transparent 27rem);
   }
 
   a:focus-visible,
@@ -33,7 +38,7 @@
   }
 
   ::selection {
-    background: #d8e8c8;
+    background: #d9f26b;
     color: var(--color-green-deep);
   }
 }
@@ -48,7 +53,7 @@
   }
 
   .eyebrow::before {
-    @apply h-2 w-2 rounded-full bg-[#85a969] content-[''];
+    @apply h-2 w-2 rounded-full bg-coral content-[''];
   }
 
   .section-title {

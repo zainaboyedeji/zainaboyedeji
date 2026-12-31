@@ -114,18 +114,18 @@ export default function Home() {
       <Navigation />
       <main>
         <section
-          className="relative overflow-hidden py-[102px] max-[800px]:py-[75px] max-[600px]:py-[66px]"
+          className="relative overflow-hidden bg-[linear-gradient(125deg,#fffaf1_0%,#fbf8f0_50%,#edf4db_100%)] py-[102px] max-[800px]:py-[75px] max-[600px]:py-[66px]"
           id="home"
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-[140px] top-10 h-[510px] w-[510px] rounded-full border border-[#dbe4d2] after:absolute after:-right-[72px] after:top-[61px] after:h-[370px] after:w-[370px] after:rounded-full after:border after:border-[#e2e8dc] after:content-[''] max-[600px]:-right-[275px] max-[600px]:top-0 max-[600px]:h-[430px] max-[600px]:w-[430px]"
+            className="pointer-events-none absolute -right-[140px] top-10 h-[510px] w-[510px] rounded-full border border-[#d6dfc7] after:absolute after:-right-[72px] after:top-[61px] after:h-[370px] after:w-[370px] after:rounded-full after:border after:border-[#dce4d0] after:content-[''] max-[600px]:-right-[275px] max-[600px]:top-0 max-[600px]:h-[430px] max-[600px]:w-[430px]"
           />
           <div className="shell relative z-[1] grid grid-cols-[minmax(0,1.2fr)_minmax(260px,.8fr)] items-center gap-16 max-[800px]:grid-cols-1 max-[800px]:gap-[42px]">
             <div>
               <p className="eyebrow">Software engineer · Public health researcher</p>
               <h1 className="mb-[22px] max-w-[670px] font-serif text-[clamp(3.25rem,6.5vw,5.7rem)] font-medium leading-[.99] tracking-[-.075em] max-[600px]:text-[clamp(3.1rem,15vw,4.4rem)]">
-                Technology with <em className="text-green not-italic">people</em>{" "}
+                Technology with <em className="text-coral not-italic">people</em>{" "}
                 at its center.
               </h1>
               <p className="mb-[30px] max-w-[570px] text-[1.05rem] leading-[1.8] text-[#58685f] max-[600px]:text-[.96rem]">
@@ -146,33 +146,77 @@ export default function Home() {
                 </a>
               </div>
             </div>
-            <aside className="relative max-w-[480px] rounded-[7px_30px] border border-[#dfe6db] bg-[#fffefa]/80 p-[31px] shadow-[0_20px_60px_rgba(38,61,46,.07)] before:absolute before:-top-[11px] before:left-7 before:h-[5px] before:w-[54px] before:rounded-full before:bg-lime before:content-[''] max-[600px]:p-[25px]">
-              <p className="mb-[17px] text-[.7rem] font-bold uppercase tracking-[.12em] text-[#76837a]">
-                Where engineering meets public health
-              </p>
-              <h2 className="mb-3 font-serif text-[1.9rem] font-normal leading-[1.18] tracking-[-.045em]">
-                Building a thoughtful bridge to health AI.
-              </h2>
-              <p className="mb-[23px] text-[.89rem] text-muted">
-                Grounded in software delivery, biomedical research, and current
-                public health training—not hype.
-              </p>
-              <ul className="m-0 grid list-none gap-[11px] p-0 text-[.82rem] font-semibold text-[#40554a]">
-                {[
-                  "Health AI ethics & implementation",
-                  "Epidemiology & surveillance frameworks",
-                  "AI risk, governance & accountability",
-                ].map((item) => (
-                  <li className="flex items-center gap-2.5 before:h-1.5 before:w-1.5 before:shrink-0 before:rounded-full before:bg-[#94b56c] before:content-['']" key={item}>
-                    {item}
-                  </li>
-                ))}
-              </ul>
+            <aside className="relative max-w-[480px] overflow-hidden rounded-[28px] bg-green-deep p-6 text-[#fffdf4] shadow-[0_28px_80px_rgba(24,60,51,.24)] max-[600px]:p-5">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-12 -top-16 h-44 w-44 rounded-full bg-coral/80 blur-[1px]"
+              />
+              <div className="relative z-[1] flex items-center justify-between gap-3">
+                <span className="rounded-full bg-lime px-3 py-[6px] text-[.66rem] font-extrabold uppercase tracking-[.13em] text-green-deep">
+                  Health × AI
+                </span>
+                <span className="text-[.7rem] font-semibold uppercase tracking-[.12em] text-[#c7d5c6]">
+                  Areas I’m exploring
+                </span>
+              </div>
+              <div className="relative mt-5 h-[215px] overflow-hidden rounded-[20px] bg-[#f4f0e2]">
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-[radial-gradient(#c6cfb5_1px,transparent_1px)] bg-[size:18px_18px] opacity-60"
+                />
+                <svg
+                  aria-hidden="true"
+                  className="absolute inset-0 h-full w-full"
+                  viewBox="0 0 400 215"
+                  fill="none"
+                >
+                  <path
+                    d="M42 145C93 145 91 65 153 65s60 86 119 86 49-58 91-58"
+                    stroke="#b8c8a4"
+                    strokeWidth="2"
+                    strokeDasharray="5 7"
+                  />
+                  <path
+                    d="M28 116h67l16-26 19 56 22-42 16 12h62"
+                    stroke="#ed7557"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="4"
+                  />
+                  <circle cx="256" cy="85" r="43" fill="#d9f26b" />
+                  <circle cx="256" cy="85" r="29" fill="#183c33" />
+                  <path
+                    d="M245 85h8l5-11 8 22 6-11h7"
+                    stroke="#f7f4e9"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="3"
+                  />
+                  <circle cx="92" cy="145" r="7" fill="#6675dc" />
+                  <circle cx="153" cy="65" r="7" fill="#ed7557" />
+                  <circle cx="315" cy="151" r="7" fill="#6675dc" />
+                </svg>
+                <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-[6px] text-[.62rem] font-extrabold uppercase tracking-[.1em] text-green-deep">
+                  People first
+                </span>
+                <span className="absolute right-3 top-3 rounded-full bg-[#6675dc] px-3 py-[6px] text-[.62rem] font-extrabold uppercase tracking-[.1em] text-white">
+                  Evidence led
+                </span>
+              </div>
+              <div className="relative z-[1] pt-5">
+                <h2 className="mb-2 font-serif text-[1.75rem] font-medium leading-[1.15] tracking-[-.04em]">
+                  Better questions. Safer systems.
+                </h2>
+                <p className="mb-0 max-w-[400px] text-[.84rem] leading-[1.7] text-[#cbd7cb]">
+                  Bringing engineering, epidemiology, and health AI ethics into
+                  the same conversation.
+                </p>
+              </div>
             </aside>
           </div>
         </section>
 
-        <div className="border-y border-line bg-[#edf0e9]" aria-label="Career highlights">
+        <div className="border-y border-[#dce7c7] bg-[#eaf3cf]" aria-label="Career highlights">
           <div className="shell grid grid-cols-3 max-[600px]:grid-cols-1 max-[600px]:py-2">
             {[
               ["6+ years", "Building software across fintech, mobility & more"],
@@ -185,7 +229,7 @@ export default function Home() {
                 } ${index === 2 ? "border-r-0 max-[600px]:border-b-0" : ""}`}
                 key={value}
               >
-                <strong className="whitespace-nowrap font-serif text-[2rem] font-normal tracking-[-.06em] text-green max-[600px]:min-w-[90px] max-[600px]:text-[1.8rem]">
+                <strong className={`whitespace-nowrap font-serif text-[2rem] font-normal tracking-[-.06em] max-[600px]:min-w-[90px] max-[600px]:text-[1.8rem] ${index === 2 ? "text-coral" : "text-green-deep"}`}>
                   {value}
                 </strong>
                 <span className="max-w-[155px] text-[.77rem] leading-[1.45] text-[#65736a]">
@@ -253,7 +297,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-[#eaf0e8] py-[105px] max-[600px]:py-[74px]" id="experience">
+        <section className="bg-[#f0eee5] py-[105px] max-[600px]:py-[74px]" id="experience">
           <div className="shell">
             <div className="mb-12 grid grid-cols-[minmax(0,.8fr)_minmax(280px,.55fr)] items-end gap-9 max-[800px]:grid-cols-1 max-[800px]:gap-4 max-[600px]:mb-8">
               <div>
@@ -270,30 +314,30 @@ export default function Home() {
                 automotive businesses.
               </p>
             </div>
-            <div className="border-t border-[#d3ddd1]">
-              {experience.map((job) => (
+            <div className="grid gap-[14px]">
+              {experience.map((job, index) => (
                 <article
-                  className="grid grid-cols-[160px_minmax(0,1fr)_125px] gap-7 border-b border-[#d3ddd1] py-7 max-[800px]:grid-cols-[125px_minmax(0,1fr)] max-[800px]:gap-4 max-[600px]:grid-cols-1 max-[600px]:gap-1 max-[600px]:py-[23px]"
+                  className={`grid grid-cols-[160px_minmax(0,1fr)_125px] gap-7 rounded-[22px] border border-white border-l-[5px] bg-[#fffdf8] px-6 py-7 shadow-[0_8px_30px_rgba(36,56,43,.06)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_20px_42px_rgba(36,56,43,.11)] max-[800px]:grid-cols-[125px_minmax(0,1fr)] max-[800px]:gap-4 max-[600px]:grid-cols-1 max-[600px]:gap-1 max-[600px]:px-5 max-[600px]:py-[23px] ${index === 0 ? "border-l-coral" : "border-l-[#cfe36f]"}`}
                   key={job.company}
                 >
-                  <p className="pt-1 text-[.76rem] font-semibold tracking-[.02em] text-[#66776b] max-[600px]:pt-0">
+                  <p className="pt-1 text-[.76rem] font-bold tracking-[.02em] text-[#53675a] max-[600px]:pt-0">
                     {job.dates}
                   </p>
                   <div className="max-[800px]:col-span-2 max-[800px]:col-start-1 max-[800px]:row-start-2 max-[800px]:mt-0 max-[600px]:col-span-1 max-[600px]:row-start-3 max-[600px]:mt-3">
                     <h3 className="mb-[3px] font-serif text-[1.48rem] font-normal tracking-[-.035em]">
                       {job.title}
                     </h3>
-                    <p className="mb-[11px] text-[.8rem] font-bold text-green">
+                    <p className="mb-[11px] text-[.8rem] font-extrabold text-green">
                       {job.company}
                     </p>
-                    <p className="mb-3 max-w-[660px] text-[.86rem] text-[#57675d]">
+                    <p className="mb-3 max-w-[660px] text-[.86rem] leading-[1.75] text-[#526158]">
                       {job.description}
                     </p>
-                    <p className="mb-0 max-w-[670px] border-l-2 border-[#9cb87b] pl-[13px] text-[.81rem] font-semibold text-[#354d3e]">
+                    <p className="mb-0 max-w-[670px] border-l-2 border-[#ed7557] pl-[13px] text-[.81rem] font-semibold leading-[1.65] text-[#304a3e]">
                       {job.outcome}
                     </p>
                   </div>
-                  <div className="pt-[5px] text-right text-[.75rem] text-[#738076] max-[800px]:col-start-2 max-[800px]:row-start-1 max-[800px]:text-left max-[600px]:col-start-1 max-[600px]:row-start-2">
+                  <div className="pt-[5px] text-right text-[.75rem] font-medium text-[#69766d] max-[800px]:col-start-2 max-[800px]:row-start-1 max-[800px]:text-left max-[600px]:col-start-1 max-[600px]:row-start-2">
                     {job.location}
                   </div>
                 </article>
@@ -319,7 +363,7 @@ export default function Home() {
               </p>
             </div>
             <div className="grid grid-cols-2 gap-[18px] max-[600px]:grid-cols-1">
-              <article className="min-h-[220px] rounded-[4px_22px] border border-line bg-[#fffefa] p-[27px] max-[600px]:min-h-0">
+              <article className="min-h-[220px] rounded-[4px_22px] border border-[#e5e9d5] bg-[#f0f5df] p-[27px] shadow-[0_14px_40px_rgba(55,76,42,.06)] max-[600px]:min-h-0">
                 <p className="mb-[26px] text-[.7rem] font-bold uppercase tracking-[.12em] text-green">
                   2026 — 2027
                 </p>
@@ -338,7 +382,7 @@ export default function Home() {
                   epidemiology.
                 </p>
               </article>
-              <article className="min-h-[220px] rounded-[4px_22px] border border-line bg-[#fffefa] p-[27px] max-[600px]:min-h-0">
+              <article className="min-h-[220px] rounded-[4px_22px] border border-[#e0e3f3] bg-[#eff0ff] p-[27px] shadow-[0_14px_40px_rgba(57,65,131,.06)] max-[600px]:min-h-0">
                 <p className="mb-[26px] text-[.7rem] font-bold uppercase tracking-[.12em] text-green">
                   2013 — 2017
                 </p>
@@ -373,14 +417,14 @@ export default function Home() {
               </p>
             </div>
             <div className="grid grid-cols-2 gap-3 max-[600px]:grid-cols-1">
-              {certifications.map((certification) => (
+              {certifications.map((certification, index) => (
                 <article
-                  className="grid grid-cols-[38px_1fr] gap-[14px] border border-line bg-[#fffefa]/70 p-[21px]"
+                  className={`grid grid-cols-[38px_1fr] gap-[14px] rounded-[18px] border border-white/80 p-[21px] shadow-[0_10px_30px_rgba(43,55,44,.06)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_18px_36px_rgba(43,55,44,.11)] ${["bg-[#fff0e7]", "bg-[#edf0ff]", "bg-[#edf5d9]", "bg-[#fff4d8]", "bg-[#e5f3ec]"][index]}`}
                   key={certification.title}
                 >
                   <span
                     aria-hidden="true"
-                    className="grid h-[35px] w-[35px] place-items-center rounded-full bg-[#e8efe2] font-serif text-base text-[#547148]"
+                    className={`grid h-[38px] w-[38px] place-items-center rounded-full font-serif text-base text-white ${["bg-coral", "bg-blue", "bg-green", "bg-[#bc8a28]", "bg-[#327d64]"][index]}`}
                   >
                     ✳
                   </span>
@@ -418,30 +462,43 @@ export default function Home() {
               </p>
             </div>
             <div className="grid grid-cols-3 gap-[14px] max-[600px]:grid-cols-1">
-              {[
+              {([
                 [
                   "Frontend engineering",
-                  "JavaScript · TypeScript · React · Next.js · Vue · Nuxt · React Native · Redux · Tailwind CSS · SCSS · Material UI · Ant Design",
+                  ["JavaScript", "TypeScript", "React", "Next.js", "Vue", "Nuxt", "React Native", "Redux", "Tailwind CSS", "SCSS", "Material UI", "Ant Design"],
+                  "bg-[#edf5d9]",
+                  "border-[#b7d477]",
                 ],
                 [
                   "Backend & delivery",
-                  "Node.js · Express · REST APIs · API testing · Authentication flows · MongoDB · MySQL · Firebase · Docker · Git · GitHub Actions · AWS S3",
+                  ["Node.js", "Express", "REST APIs", "API testing", "Authentication", "MongoDB", "MySQL", "Firebase", "Docker", "Git", "GitHub Actions", "AWS S3"],
+                  "bg-[#eff0ff]",
+                  "border-[#aeb7f3]",
                 ],
                 [
                   "Research & governance",
-                  "Epidemiology · Survey and research methods · Ethical AI · Health AI implementation · Disaster risk reduction · Regulatory alignment · Technical writing",
+                  ["Epidemiology", "Research methods", "Ethical AI", "Health AI", "Disaster risk", "Regulatory alignment", "Technical writing"],
+                  "bg-[#fff0e7]",
+                  "border-[#f0ae98]",
                 ],
-              ].map(([title, skills]) => (
+              ] as const).map(([title, skills, tone, accent]) => (
                 <article
-                  className="border-t-2 border-[#8ca777] bg-[#eef1eb] p-[22px]"
+                  className={`rounded-[20px] border-t-[5px] p-[22px] shadow-[0_12px_34px_rgba(43,55,44,.06)] ${tone} ${accent}`}
                   key={title}
                 >
-                  <h3 className="mb-3 font-serif text-[1.18rem] font-normal">
+                  <h3 className="mb-4 font-serif text-[1.25rem] font-normal">
                     {title}
                   </h3>
-                  <p className="mb-0 text-[.81rem] leading-[1.8] text-muted">
-                    {skills}
-                  </p>
+                  <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
+                    {skills.map((skill) => (
+                      <li
+                        className="rounded-full border border-white/90 bg-white/75 px-2.5 py-[5px] text-[.72rem] font-semibold text-[#46584e]"
+                        key={skill}
+                      >
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
                 </article>
               ))}
             </div>

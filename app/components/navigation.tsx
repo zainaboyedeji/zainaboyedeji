@@ -20,11 +20,14 @@ export function Navigation() {
         aria-label="Main navigation"
       >
         <a
-          className="font-serif text-[1.1rem] font-bold tracking-[-.035em] text-ink no-underline"
+          className="flex items-center gap-2.5 font-serif text-[1.1rem] font-bold tracking-[-.035em] text-ink no-underline"
           href="#home"
           aria-label="Zainab Oyedeji home"
         >
-          Zainab Oyedeji
+          <span className="grid h-9 w-9 place-items-center rounded-[12px] bg-lime font-sans text-[.72rem] font-extrabold tracking-[-.04em] text-green-deep shadow-[0_4px_12px_rgba(80,107,37,.16)]">
+            ZO
+          </span>
+          <span>Zainab Oyedeji</span>
         </a>
         <button
           className="hidden border-0 bg-transparent px-0 py-2 pl-3 text-[.9rem] font-semibold text-ink max-[600px]:block"
@@ -45,7 +48,7 @@ export function Navigation() {
             <a
               className={`text-[.83rem] font-semibold text-[#52635a] no-underline transition-colors hover:text-green max-[600px]:border-b max-[600px]:border-[#edf0e9] max-[600px]:py-3 ${
                 index === links.length - 1
-                  ? "rounded-full border border-[#b9c8b8] px-[17px] text-green-deep max-[600px]:rounded-none max-[600px]:border-0 max-[600px]:py-3"
+                  ? "rounded-full border border-[#c3d7aa] bg-[#eef4dc] px-[17px] text-green-deep transition-colors hover:bg-lime max-[600px]:rounded-none max-[600px]:border-0 max-[600px]:bg-transparent max-[600px]:py-3"
                   : ""
               }`}
               href={href}
