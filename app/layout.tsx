@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Zainab Oyedeji — Software Engineer & Public Health Researcher",
+  title: "Zainab Oyedeji — Health Tech, Software Engineer & Public Health Researcher",
   description:
-    "Zainab Oyedeji is a software engineer and public health researcher working at the intersection of health AI, epidemiology, and responsible technology.",
+    "Zainab Oyedeji is a health tech software engineer and public health researcher focused on useful, responsible digital health products.",
   openGraph: {
-    title: "Zainab Oyedeji — Software Engineer & Public Health Researcher",
+    title: "Zainab Oyedeji — Health Tech, Software Engineer & Public Health Researcher",
     description:
-      "Building reliable digital products and exploring how public health can help make AI safer, more useful, and more accountable.",
+      "Building reliable health technology and digital products informed by public health, evidence, and people’s needs.",
     type: "website",
   },
 };
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="light" suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );

@@ -1,7 +1,7 @@
 # Zainab Oyedeji — Portfolio
 
-A personal portfolio highlighting Zainab's software engineering experience,
-public health education, and focus on responsible health AI.
+A personal portfolio highlighting Zainab's health tech software engineering
+experience and public health education.
 
 ## Stack
 
@@ -38,6 +38,7 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Project structure
 
 - `app/page.tsx` — portfolio content and experience/certification data
+- `app/products/page.tsx` — selected products and illustrative interface previews
 - `app/components/navigation.tsx` — responsive navigation
 - `app/globals.css` — Tailwind setup, theme, and global styles
 - `app/layout.tsx` — root layout and page metadata
