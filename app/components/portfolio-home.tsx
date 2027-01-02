@@ -309,22 +309,22 @@ export function PortfolioHome() {
             direction="right"
           >
             <div className="selected-work-copy">
-              <p className="eyebrow">Selected product work · 01—06</p>
+              <p className="eyebrow">Selected projects · 01—03</p>
               <h2>
                 Different systems.
                 <br />
                 <em>Real people.</em>
               </h2>
               <p>
-                Explore work across fintech, mobility, automotive, and travel.
+                Explore live work across editorial media, beauty retail, and AI skincare.
               </p>
               <a className="pill-button" href="/products">
                 Explore the projects <ArrowIcon />
               </a>
             </div>
             <div aria-hidden="true" className="work-orbit">
-              <span className="work-orbit-number">06</span>
-              <span className="work-orbit-label">PROJECT STORIES</span>
+              <span className="work-orbit-number">03</span>
+              <span className="work-orbit-label">LIVE PROJECTS</span>
               <span className="work-orbit-ring work-orbit-ring-one" />
               <span className="work-orbit-ring work-orbit-ring-two" />
             </div>
