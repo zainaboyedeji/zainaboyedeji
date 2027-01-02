@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MotionReveal } from "@/app/components/motion-reveal";
 import { Navigation } from "@/app/components/navigation";
 
 export const metadata: Metadata = {
@@ -267,40 +268,54 @@ export default function Products() {
     <>
       <Navigation />
       <main>
-        <section className="relative overflow-hidden bg-[#f8eef3] py-[76px] max-[600px]:py-[58px]">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -top-28 h-[390px] w-[390px] rounded-full border border-[#d9bfa8] after:absolute after:-left-12 after:top-20 after:h-[280px] after:w-[280px] after:rounded-full after:border after:border-[#dfc7b1] after:content-[''] max-[600px]:-right-[260px]"
-          />
-          <div className="shell relative grid grid-cols-[minmax(0,1fr)_220px] items-center gap-10 max-[800px]:grid-cols-1">
-            <div>
-              <p className="eyebrow mb-5">Selected product work · 01—06</p>
-              <h1 className="mb-5 max-w-[760px] font-serif text-[clamp(3rem,6.2vw,5.2rem)] font-normal leading-[.99] tracking-[-.075em]">
-                A closer look at
-                <br className="max-[600px]:hidden" /> things I’ve built.
+        <section className="products-hero">
+          <div className="shell products-cover">
+            <div className="products-cover-copy">
+              <p className="eyebrow">A selection of things I’ve helped build</p>
+              <h1>
+                Making complex
+                <br />
+                systems feel
+                <br />
+                <em>simple.</em>
               </h1>
-              <p className="mb-0 max-w-[540px] text-[.98rem] leading-[1.8] text-[#655c54]">
+              <p>
                 Product stories from fintech, mobility, automotive, and travel.
-                The previews are playful sketches—not production screenshots.
+                The previews are sketches—not production screenshots.
               </p>
+              <a className="hero-text-link" href="#product-library">
+                Explore the collection <span aria-hidden="true">↓</span>
+              </a>
             </div>
-            <div
-              aria-hidden="true"
-              className="relative mx-auto grid h-[190px] w-[190px] place-items-center rounded-full bg-[#9a607f] text-white shadow-[0_22px_50px_rgba(99,53,76,.14)] max-[800px]:hidden"
-            >
-              <span className="font-serif text-[7rem] leading-none tracking-[-.1em]">
-                06
-              </span>
-              <span className="absolute -bottom-3 right-[-18px] rotate-[-7deg] rounded-full bg-[#edd08e] px-4 py-2 text-[.65rem] font-extrabold uppercase tracking-[.12em] text-green-deep">
-                People-first work
-              </span>
+            <div aria-hidden="true" className="products-cover-art">
+              <span className="cover-orbit cover-orbit-one" />
+              <span className="cover-orbit cover-orbit-two" />
+              <span className="cover-orbit cover-orbit-three" />
+              <span className="cover-orbit-center">06</span>
+              <span className="cover-orbit-label">PRODUCT STORIES</span>
+              <span className="cover-orbit-spark">✳</span>
             </div>
+          </div>
+          <div className="products-cover-footer shell">
+            <span>01 — 06</span>
+            <span>Built with care, across industries</span>
+            <span>Scroll to view ↓</span>
           </div>
         </section>
 
-        <section className="pb-[105px] pt-10 max-[600px]:pb-[74px]" aria-label="Products">
-          <div className="product-showcase shell">
-            <fieldset className="product-filter mb-7 flex flex-wrap gap-2 border-0 p-0 max-[600px]:flex-nowrap max-[600px]:overflow-x-auto max-[600px]:pb-2">
+        <section className="product-library" id="product-library" aria-label="Products">
+          <MotionReveal className="shell">
+            <div className="product-library-heading">
+              <div>
+                <p className="eyebrow">Selected work</p>
+                <h2>Across the disciplines.</h2>
+              </div>
+              <p>
+                Choose an industry to browse, or open a project to see more
+                about my contribution.
+              </p>
+            </div>
+            <fieldset className="product-filter">
               <legend className="sr-only">Filter products by industry</legend>
               {[
                 ["all", "Everything"],
@@ -327,63 +342,59 @@ export default function Products() {
               ))}
             </fieldset>
 
-            <div className="grid grid-cols-2 gap-5 max-[600px]:grid-cols-1">
+            <div className="product-grid motion-stagger">
               {products.map((product, index) => (
                 <article
-                  className={`product-card rounded-[24px] border p-4 transition duration-300 hover:-translate-y-1 hover:shadow-[0_22px_42px_rgba(69,57,43,.11)] max-[600px]:p-3 ${product.tone}`}
+                  className={`product-card ${product.tone}`}
                   data-category={product.filter}
                   key={product.title}
                 >
                   <ProductPreview type={product.type} tone={product.previewTone} />
-                  <div className="px-2 pb-2 pt-5 max-[600px]:px-1">
-                    <p className="mb-2 text-[.68rem] font-extrabold uppercase tracking-[.1em] text-green">
+                  <div className="product-card-content">
+                    <p className="product-card-category">
                       {product.category}
                     </p>
-                    <h2 className="mb-2 font-serif text-[1.55rem] font-normal tracking-[-.045em]">
+                    <h2>
                       {product.title}
                     </h2>
-                    <p className="mb-0 max-w-[520px] text-[.85rem] leading-[1.75] text-muted">
+                    <p className="product-card-description">
                       {product.description}
                     </p>
-                    <details className="group mt-4 border-t border-line pt-3">
-                      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-[.76rem] font-semibold text-green-deep">
+                    <details className="product-card-details">
+                      <summary>
                         A little more about my role
-                        <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-line text-[1rem] font-normal transition-transform group-open:rotate-45">
+                        <span aria-hidden="true">
                           +
                         </span>
                       </summary>
-                      <p className="mb-1 mt-3 text-[.78rem] leading-[1.7] text-muted">
+                      <p>
                         {product.contribution}
                       </p>
                     </details>
-                    <span className="mt-4 inline-block font-serif text-[.82rem] text-[#98a18f]">
+                    <span className="product-card-index">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                   </div>
                 </article>
               ))}
             </div>
-          </div>
+          </MotionReveal>
         </section>
 
-        <section className="pb-20 max-[600px]:pb-14">
-          <div className="shell">
-            <div className="rounded-[22px] border border-line bg-[#fff2f7] px-9 py-8 max-[600px]:px-6">
-              <p className="mb-2 font-serif text-[1.5rem] tracking-[-.035em] text-green-deep">
-                Have a product in mind?
-              </p>
-              <p className="mb-4 max-w-[530px] text-[.87rem] leading-[1.7] text-muted">
+        <section className="product-contact-section">
+          <MotionReveal className="shell">
+            <div>
+              <p className="eyebrow">Have something thoughtful in mind?</p>
+              <h2>Let’s make it work for people.</h2>
+              <p>
                 I’m always interested in thoughtful work at the intersection
                 of technology, health, and people.
               </p>
-              <a
-                className="text-[.85rem] font-bold text-green-deep underline decoration-[#9ab476] underline-offset-4"
-                href="mailto:zainaboyedejii@gmail.com"
-              >
-                Get in touch
+              <a className="pill-button" href="mailto:zainaboyedejii@gmail.com">
+                Get in touch <span aria-hidden="true">↗</span>
               </a>
             </div>
-          </div>
+          </MotionReveal>
         </section>
       </main>
       <footer className="pb-7 text-[.75rem] text-[#738076]">
